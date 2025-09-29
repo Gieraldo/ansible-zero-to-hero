@@ -1,8 +1,4 @@
 # ⚡️ Ansible Zero to Hero  
-
-> Belajar Ansible dari dasar sampai level expert dengan pendekatan **praktis** dan **bertahap**.  
-> Cocok buat SysAdmin, DevOps, atau siapa saja yang ingin menguasai automation menggunakan Ansible.  
-
 ---
 
 ## 📑 Table of Contents  
